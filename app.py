@@ -106,7 +106,7 @@ itinerary = [
         "time": "11:05 AM",
         "title": "Arrive at JB & Grab to Mount Austin",
         "category": "Transport",
-        "desc": "Clear Malaysian customs and book Grab to Mount Austin (~25 mins drive).",
+        "desc": "Grab to Mount Austin (~25 mins drive).",
         "link": None,
         "link_text": None
     },
