@@ -227,7 +227,7 @@ else:
             with st.expander("💆 View Siam Oasis Massage Schedule", expanded=True):
                 col1, col2, col3 = st.columns(3)
                 col1.metric("4:00 PM", "Hui Chun, Doreen, Ai Lin, Chew Ling, Jabar")
-                col2.metric("4:30 PM", "Jolene (1)")
+                col2.metric("4:30 PM", "Jolene")
                 col3.metric("5:00 PM", "Wai Yee, Celine, Lynna, Stacy")
 
 st.divider()
