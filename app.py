@@ -68,7 +68,7 @@ event_date = sg_tz.localize(datetime(2026, 12, 8, 10, 20))
 days_left = (event_date.date() - now.date()).days
 
 if days_left > 0:
-    st.info(f"⏳ **{days_left} days to go!** Don't forget your passport (minimum 6 months validity) and MDAC submission.")
+    st.info(f"⏳ **{days_left} days to go!** Don't forget your passport (minimum 6 months validity).")
 elif days_left == 0:
     st.success("🎉 **Today is the day!** Have a great time in JB!")
 else:
@@ -226,9 +226,9 @@ else:
         if item.get("massage_slots"):
             with st.expander("💆 View Siam Oasis Massage Schedule", expanded=True):
                 col1, col2, col3 = st.columns(3)
-                col1.metric("4:00 PM", "5 × LCCD")
+                col1.metric("4:00 PM", "Hui Chun, Doreen, Ai Lin, Chew Ling, Jabar")
                 col2.metric("4:30 PM", "Jolene (1)")
-                col3.metric("5:00 PM", "4 × WPPD")
+                col3.metric("5:00 PM", "Wai Yee, Celine, Lynna, Stacy")
 
 st.divider()
 st.caption("LCCDxWPPD Teambuilding • Built with Streamlit")
