@@ -54,18 +54,16 @@ st.markdown("""
         .time-badge, .event-title { color: #f8fafc; }
         .event-desc { color: #cbd5e1; }
     }
-st.markdown("""
-<style>
+    
     /* Smaller text and labels inside expanders */
     [data-testid="stExpander"] [data-testid="stExpanderDetails"] p,
     [data-testid="stExpander"] [data-testid="stExpanderDetails"] div,
     [data-testid="stExpander"] [data-testid="stMetricLabel"] {
-        font-size: 0.85rem;
+        font-size: 0.85rem !important; ;
     }
-
     /* Smaller metric numbers inside expanders */
     [data-testid="stExpander"] [data-testid="stMetricValue"] {
-        font-size: 1.05rem;
+        font-size: 1.05rem !important;
     }
 </style>
 """, unsafe_allow_html=True)
