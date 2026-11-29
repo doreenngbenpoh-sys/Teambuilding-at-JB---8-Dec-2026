@@ -5,7 +5,7 @@ import pytz
 # Page Configuration
 st.set_page_config(
     page_title="LCCDxWPPD JB Teambuilding",
-    page_icon="🇲🇾",
+    page_icon="🌏",
     layout="centered"
 )
 
@@ -69,7 +69,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # Header Section
-st.title("🇲🇾 LCCDxWPPD Teambuilding")
+st.title("🌏 LCCDxWPPD Teambuilding")
 st.subheader("📅 Tuesday, 8 December 2026 • Johor Bahru")
 
 # Countdown / Date Status (SGT)
@@ -93,7 +93,7 @@ itinerary = [
         "time": "10:20 AM",
         "title": "Meet Up",
         "category": "Transport",
-        "desc": "Meet at Woodlands Train Checkpoint for LCCD folks. WPPD folks bus in.",
+        "desc": "Meet at Woodlands Train Checkpoint for LCCD Folks. WPPD Folks bus in.",
         "link": None,
         "link_text": None
     },
@@ -123,7 +123,7 @@ itinerary = [
     },
     {
         "time": "11:45 AM",
-        "title": "Lunch at Edward's Urban Fish & Chips",
+        "title": "Lunch at Edward's Urban Fish & Chips - open at 12pm, booking made",
         "category": "Food",
         "desc": "Group lunch at Mount Austin.",
         "link": "https://share.google/BpjvtCCCfYlwHPuJc",
@@ -133,7 +133,7 @@ itinerary = [
         "time": "1:30 PM",
         "title": "DIY Perfume Making Workshop (Teambuilding)",
         "category": "Activity",
-        "desc": "LaStel Scents Studio (~6 mins walk from lunch).",
+        "desc": "LaStel Scents Studio (~6 mins walk from lunch), bookking made.",
         "link": "https://share.google/A981ZEoR8Zwy2BSZ4",
         "link_text": "📍 Open in Google Maps"
     },
@@ -156,7 +156,7 @@ itinerary = [
     },
     {
         "time": "6:30 PM",
-        "title": "Dinner at Din Tai Fung",
+        "title": "Dinner at Din Tai Fung - booking made",
         "category": "Food",
         "desc": "Group dinner at Mid Valley Southkey.",
         "link": "https://share.google/uMx54MDmubWPTwBd7",
