@@ -62,9 +62,6 @@ st.markdown("""
 </style>
 """, unsafe_allow_html=True)
 
-</style>
-""", unsafe_allow_html=True)
-
 # Header Section
 st.title("🇲🇾 LCCDxWPPD Teambuilding")
 st.subheader("📅 Tuesday, 8 December 2026 • Johor Bahru")
