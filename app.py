@@ -123,9 +123,9 @@ itinerary = [
     },
     {
         "time": "11:45 AM",
-        "title": "Lunch at Edward's Urban Fish & Chips - open at 12pm, booking made",
+        "title": "Lunch at Edward's Urban Fish & Chips",
         "category": "Food",
-        "desc": "Group lunch at Mount Austin.",
+        "desc": "Group lunch at Mount Austin. Booking made",
         "link": "https://share.google/BpjvtCCCfYlwHPuJc",
         "link_text": "📍 Open in Google Maps"
     },
@@ -133,7 +133,7 @@ itinerary = [
         "time": "1:30 PM",
         "title": "DIY Perfume Making Workshop (Teambuilding)",
         "category": "Activity",
-        "desc": "LaStel Scents Studio (~6 mins walk from lunch), bookking made.",
+        "desc": "LaStel Scents Studio (~6 mins walk from lunch). Booking made.",
         "link": "https://share.google/A981ZEoR8Zwy2BSZ4",
         "link_text": "📍 Open in Google Maps"
     },
@@ -156,9 +156,9 @@ itinerary = [
     },
     {
         "time": "6:30 PM",
-        "title": "Dinner at Din Tai Fung - booking made",
+        "title": "Dinner at Din Tai Fung",
         "category": "Food",
-        "desc": "Group dinner at Mid Valley Southkey.",
+        "desc": "Group dinner at Mid Valley Southkey. Booking made.",
         "link": "https://share.google/uMx54MDmubWPTwBd7",
         "link_text": "📍 Open in Google Maps"
     },
