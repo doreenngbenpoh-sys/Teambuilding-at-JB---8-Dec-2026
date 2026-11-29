@@ -69,7 +69,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # Header Section
-st.title("🌏 LCCDxWPPD Teambuilding x 20pax")
+st.title("🌏 LCCDxWPPD Teambuilding - 20pax")
 st.subheader("📅 Tuesday, 8 December 2026 • Johor Bahru")
 
 # Countdown / Date Status (SGT)
