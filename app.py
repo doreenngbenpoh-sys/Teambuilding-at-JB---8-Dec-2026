@@ -60,12 +60,12 @@ st.markdown("""
     [data-testid="stExpander"] [data-testid="stExpanderDetails"] p,
     [data-testid="stExpander"] [data-testid="stExpanderDetails"] div,
     [data-testid="stExpander"] [data-testid="stMetricLabel"] {
-        font-size: 0.85rem !important;
+        font-size: 0.85rem;
     }
 
     /* Smaller metric numbers inside expanders */
     [data-testid="stExpander"] [data-testid="stMetricValue"] {
-        font-size: 1.05rem !important;
+        font-size: 1.05rem;
     }
 </style>
 """, unsafe_allow_html=True)
