@@ -69,7 +69,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 # Header Section
-st.title("🌏 LCCDxWPPD Teambuilding")
+st.title("🌏 LCCDxWPPD Teambuilding x 20pax")
 st.subheader("📅 Tuesday, 8 December 2026 • Johor Bahru")
 
 # Countdown / Date Status (SGT)
@@ -123,7 +123,7 @@ itinerary = [
     },
     {
         "time": "11:45 AM",
-        "title": "Lunch at Edward's Urban Fish & Chips",
+        "title": "Lunch at Edward's Urban Fish & Chips - Muslim Friendly",
         "category": "Food",
         "desc": "Group lunch at Mount Austin. Booking made",
         "link": "https://share.google/BpjvtCCCfYlwHPuJc",
@@ -156,7 +156,7 @@ itinerary = [
     },
     {
         "time": "6:30 PM",
-        "title": "Dinner at Din Tai Fung",
+        "title": "Dinner at Din Tai Fung - No Pork, No Lard",
         "category": "Food",
         "desc": "Group dinner at Mid Valley Southkey. Booking made.",
         "link": "https://share.google/uMx54MDmubWPTwBd7",
