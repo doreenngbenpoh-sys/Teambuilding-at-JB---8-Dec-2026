@@ -54,6 +54,14 @@ st.markdown("""
         .time-badge, .event-title { color: #f8fafc; }
         .event-desc { color: #cbd5e1; }
     }
+st.markdown("""
+<style>
+    [data-testid="stExpander"] summary p {
+        font-size: 0.9rem !important;
+    }
+</style>
+""", unsafe_allow_html=True)
+
 </style>
 """, unsafe_allow_html=True)
 
