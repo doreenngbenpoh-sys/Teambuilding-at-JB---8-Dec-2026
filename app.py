@@ -79,7 +79,7 @@ event_date = sg_tz.localize(datetime(2026, 12, 8, 10, 20))
 days_left = (event_date.date() - now.date()).days
 
 if days_left > 0:
-    st.info(f"⏳ **{days_left} days to go!** Don't forget your passport and travrl insurance.")
+    st.info(f"⏳ **{days_left} days to go!** Don't forget your passport and travel insurance.")
 elif days_left == 0:
     st.success("🎉 **Today is the day!** Have a great time in JB!")
 else:
