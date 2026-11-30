@@ -94,8 +94,8 @@ itinerary = [
         "title": "Meet Up",
         "category": "Transport",
         "desc": "Meet at Woodlands Train Checkpoint for LCCD Folks. WPPD Folks bus in.",
-        "link": None,
-        "link_text": None
+        "link": "https://share.google/tpjS46reXPhvir4iy",
+        "link_text": "📍 Open in Google Maps"
     },
     {
         "time": "10:30 AM",
@@ -167,8 +167,8 @@ itinerary = [
         "title": "Grab to JB Train Station",
         "category": "Transport",
         "desc": "Head back to JB Sentral (~15 mins drive).",
-        "link": None,
-        "link_text": None
+        "link": "https://share.google/2Xm7vUUWh9mvbQ3lT",
+        "link_text": "📍 Open in Google Maps"
     },
     {
         "time": "9:00 PM",
