@@ -149,7 +149,7 @@ itinerary = [
         "time": "4:00 PM",
         "title": "Free & Easy / Massage at Siam Oasis",
         "category": "Activity",
-        "desc": "Mid Valley Southkey. Staggered massage slots scheduled (see breakdown below).",
+        "desc": "Mid Valley Southkey. Staggered massage slots scheduled (see breakdown below). LCCD booking under Doreen, WPPD booking under Lynna. Go direct to Siam Oasis and make payment for your own massage.",
         "link": "https://share.google/0cOG5zLtevZpKAzZg",
         "link_text": "📍 Open Siam Oasis Location",
         "massage_slots": True
