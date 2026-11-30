@@ -142,8 +142,8 @@ itinerary = [
         "title": "Grab to Mid Valley Southkey",
         "category": "Transport",
         "desc": "Travel from Mount Austin to The Mall, Mid Valley Southkey (~15 mins drive).",
-        "link": None,
-        "link_text": None
+        "link": "https://share.google/dEvu8Z1kcm4GgZkzX",
+        "link_text": "📍 Open in Google Maps"
     },
     {
         "time": "4:00 PM",
