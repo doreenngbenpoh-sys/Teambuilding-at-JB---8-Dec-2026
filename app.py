@@ -115,7 +115,7 @@ itinerary = [
     },
     {
         "time": "11:05 AM",
-        "title": "Arrive at JB & Grab to Mount Austin",
+        "title": "Arrive at JB & Grab to Mount Austin for lunch",
         "category": "Transport",
         "desc": "Grab to Mount Austin (~25 mins drive).",
         "link": None,
@@ -158,7 +158,7 @@ itinerary = [
         "time": "6:30 PM",
         "title": "Dinner at Din Tai Fung - No Pork, No Lard",
         "category": "Food",
-        "desc": "Group dinner at Mid Valley Southkey. Booking made.",
+        "desc": "Group dinner. Booking made.",
         "link": "https://share.google/uMx54MDmubWPTwBd7",
         "link_text": "📍 Open in Google Maps"
     },
