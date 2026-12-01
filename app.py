@@ -79,7 +79,7 @@ event_date = sg_tz.localize(datetime(2026, 12, 8, 10, 20))
 days_left = (event_date.date() - now.date()).days
 
 if days_left > 0:
-    st.info(f"⏳ **{days_left} days to go!** Don't forget your passport, travel insurance and overseas roaming.")
+    st.info(f"⏳ **{days_left} days to go!** Don't forget your Passport, Travel Insurance, Overseas Roaming and Sign BCA Indemnity Form.")
 elif days_left == 0:
     st.success("🎉 **Today is the day!** Have a great time in JB!")
 else:
@@ -115,7 +115,7 @@ itinerary = [
     },
     {
         "time": "11:05 AM",
-        "title": "Arrive at JB & Grab to Mount Austin for lunch",
+        "title": "Arrive at JB & Grab to Mount Austin for Lunch",
         "category": "Transport",
         "desc": "Grab to Mount Austin (~25 mins drive).",
         "link": None,
