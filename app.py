@@ -156,10 +156,10 @@ itinerary = [
     },
     {
         "time": "6:30 PM",
-        "title": "Dinner at Din Tai Fung - No Pork, No Lard",
+        "title": "Dinner at Madam Kwan's Mid Valley Southkey  ",
         "category": "Food",
         "desc": "Group dinner. Booking made.",
-        "link": "https://share.google/uMx54MDmubWPTwBd7",
+        "link": "https://share.google/NmpCYyl1PIurTs8hx",
         "link_text": "📍 Open in Google Maps"
     },
     {
