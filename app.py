@@ -131,10 +131,10 @@ itinerary = [
     },
     {
         "time": "1:30 PM",
-        "title": "DIY Perfume Making Workshop (Teambuilding)",
+        "title": "Boardgames (Teambuilding)",
         "category": "Activity",
-        "desc": "LaStel Scents Studio (~6 mins walk from lunch). Booking made.",
-        "link": "https://share.google/A981ZEoR8Zwy2BSZ4",
+        "desc": "Life Boardgames - 桌游馆 (~8 mins drive from lunch). Booking made.",
+        "link": "https://share.google/nsbKARz0HP1lNV0zI",
         "link_text": "📍 Open in Google Maps"
     },
     {
