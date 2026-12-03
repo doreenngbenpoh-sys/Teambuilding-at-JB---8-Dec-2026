@@ -79,11 +79,13 @@ event_date = sg_tz.localize(datetime(2026, 12, 8, 10, 20))
 days_left = (event_date.date() - now.date()).days
 
 if days_left > 0:
+if days_left > 0:
     st.info(f"⏳ **{days_left} days to go!** Don't forget your Passport, Travel Insurance, Overseas Roaming and Sign BCA Indemnity Form.")
 elif days_left == 0:
     st.success("🎉 **Today is the day!** Have a great time in JB!")
 else:
     st.caption("Archive itinerary from 8 December 2026.")
+
 # Attach / Download PDF file stored in the same GitHub folder
 pdf_filename = "BCA Letter of Indemnity.pdf"
 try:
@@ -92,9 +94,13 @@ try:
             label="📄 Download BCA Letter of Indemnity PDF",
             data=pdf_file.read(),
             file_name=pdf_filename,
-            mime="application/pdf")
-    except FileNotFoundError:
-    st.caption(f"PDF file (`{pdf_filename}`) not yet uploaded to repository
+            mime="application/pdf"
+        )
+except FileNotFoundError:
+    st.caption(f"PDF file (`{pdf_filename}`) not yet uploaded to repository.")
+
+st.divider()
+
 
 st.divider()
 
