@@ -86,7 +86,14 @@ else:
     st.caption("Archive itinerary from 8 December 2026.")
 # Attach / Download PDF file stored in the same GitHub folder
 pdf_filename = "BCA Letter of Indemnity.pdf"
-
+try:
+    with open(pdf_filename, "rb") as pdf_file:
+        st.download_button(
+            label="📄 Download BCA Letter of Indemnity PDF",
+            data=pdf_file.read(),
+            file_name=pdf_filename,
+            mime="application/pdf"
+        )
 st.divider()
 
 # Itinerary Data
