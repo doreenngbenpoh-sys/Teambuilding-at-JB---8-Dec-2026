@@ -84,6 +84,8 @@ elif days_left == 0:
     st.success("🎉 **Today is the day!** Have a great time in JB!")
 else:
     st.caption("Archive itinerary from 8 December 2026.")
+# Attach / Download PDF file stored in the same GitHub folder
+pdf_filename = "BCA Letter of Indemnity.pdf"
 
 st.divider()
 
