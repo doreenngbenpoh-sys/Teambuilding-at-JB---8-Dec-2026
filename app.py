@@ -92,10 +92,10 @@ try:
             label="📄 Download BCA Letter of Indemnity PDF",
             data=pdf_file.read(),
             file_name=pdf_filename,
-            mime="application/pdf"
-        )
+            mime="application/pdf")
     except FileNotFoundError:
     st.caption(f"PDF file (`{pdf_filename}`) not yet uploaded to repository
+
 st.divider()
 
 # Itinerary Data
