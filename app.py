@@ -94,6 +94,8 @@ try:
             file_name=pdf_filename,
             mime="application/pdf"
         )
+        except FileNotFoundError:
+    st.caption(f"PDF file (`{pdf_filename}`) not yet uploaded to repository
 st.divider()
 
 # Itinerary Data
