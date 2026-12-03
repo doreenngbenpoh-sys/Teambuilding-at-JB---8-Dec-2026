@@ -81,7 +81,7 @@ days_left = (event_date.date() - now.date()).days
 if days_left > 0:
 if days_left > 0:
     st.info(f"⏳ **{days_left} days to go!** Don't forget your Passport, Travel Insurance, Overseas Roaming and Sign BCA Indemnity Form.")
-elif days_left == 0:
+if days_left == 0:
     st.success("🎉 **Today is the day!** Have a great time in JB!")
 else:
     st.caption("Archive itinerary from 8 December 2026.")
