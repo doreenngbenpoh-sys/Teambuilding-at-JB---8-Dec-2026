@@ -100,9 +100,6 @@ except FileNotFoundError:
 
 st.divider()
 
-
-st.divider()
-
 # Itinerary Data
 itinerary = [
     {
